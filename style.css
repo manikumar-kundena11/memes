@@ -1,0 +1,91 @@
+/* Telugu Meme Website — Full styling */
+/* CSS lo kuda konchem crazy ness undali—otherwise memes waste :) */
+
+body {
+    background: linear-gradient(135deg, #fff2d6, #ffe3b5);
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    padding: 40px;
+    animation: fadeIn 0.8s ease;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    font-size: 2.8rem;
+    color: #d56a00;
+    margin-bottom: 20px;
+    animation: bounce 1.5s infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #7a4a00;
+    margin-bottom: 25px;
+}
+
+.btn, .btn2 {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn {
+    background: #ff8600;
+    color: white;
+}
+
+.btn:hover {
+    background: #e86f00;
+    transform: scale(1.1);
+}
+
+.btn2 {
+    background: #ffaa2b;
+    color: #4a2a00;
+}
+
+.btn2:hover {
+    background: #ff9a00;
+    transform: scale(1.1);
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+    width: 80%;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    font-size: 1.1rem;
+    transition: transform .2s;
+}
+
+.box:hover {
+    transform: rotate(1deg) scale(1.02);
+}
+
+.long {
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
